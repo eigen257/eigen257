@@ -1,4 +1,4 @@
-# Hi 👋, I'm E2
+# Hi 👋, I'm Urushi Ryuta
 
 # About Me
 
