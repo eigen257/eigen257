@@ -9,7 +9,7 @@
 3. I’m currently learning Python, Rust, React, Ruby on Rails
 
 
-![](https://github-readme-stats.vercel.app/api/top-langs?username=eyamagishi&show_icons=true&locale=en&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs?username=eigen257&show_icons=true&locale=en&layout=compact)
 
 ## My favorite tech
 
